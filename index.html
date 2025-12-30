@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Social Chat UI</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: "#020617",
+            panel: "#020617",
+            primary: "#10b981",
+            muted: "#94a3b8",
+            bubble: "#0f172a"
+          },
+          fontFamily: {
+            sans: ["Inter", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-bg text-slate-100 h-screen overflow-hidden">
+
+  <div class="flex h-full">
+
+    <aside class="w-80 border-r border-white/10 bg-bg">
+      <div class="p-5 border-b border-white/10">
+        <h2 class="text-lg font-semibold">Chats</h2>
+      </div>
+
+      <div class="overflow-y-auto h-full">
+        <div class="chat-item active">
+          <div class="avatar">A</div>
+          <div>
+            <p class="font-medium">Alex</p>
+            <p class="text-sm text-muted truncate">Hey, are we still on?</p>
+          </div>
+        </div>
+
+        <div class="chat-item">
+          <div class="avatar">S</div>
+          <div>
+            <p class="font-medium">Sarah</p>
+            <p class="text-sm text-muted truncate">Sent the files</p>
+          </div>
+        </div>
+
+        <div class="chat-item">
+          <div class="avatar">J</div>
+          <div>
+            <p class="font-medium">John</p>
+            <p class="text-sm text-muted truncate">Thanks!</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="flex-1 flex flex-col">
+
+      <div class="flex items-center gap-4 p-5 border-b border-white/10">
+        <div class="avatar large">A</div>
+        <div>
+          <p class="font-semibold">Alex</p>
+          <p class="text-sm text-muted">Online</p>
+        </div>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-6 space-y-4">
+
+        <div class="message received">
+          <p>Hey! Are you free for a quick call later?</p>
+          <span class="time">10:24 AM</span>
+        </div>
+
+        <div class="message sent">
+          <p>Yes, sure. Let me know the time.</p>
+          <span class="time">10:26 AM</span>
+        </div>
+
+        <div class="message received">
+          <p>Perfect. Let’s do 3 PM.</p>
+          <span class="time">10:27 AM</span>
+        </div>
+
+      </div>
+
+      <div class="p-4 border-t border-white/10">
+        <div class="flex items-center gap-3">
+          <input
+            type="text"
+            placeholder="Type a message"
+            class="flex-1 bg-bubble px-4 py-3 rounded-full outline-none focus:ring-1 focus:ring-primary"
+          />
+          <button class="send-btn">
+            Send
+          </button>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+</body>
+</html>

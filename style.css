@@ -1,0 +1,74 @@
+.chat-item {
+  display: flex;
+  gap: 0.75rem;
+  padding: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.chat-item:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.chat-item.active {
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 9999px;
+  background: #10b981;
+  color: #022c22;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.avatar.large {
+  width: 3rem;
+  height: 3rem;
+}
+
+.message {
+  max-width: 60%;
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  position: relative;
+}
+
+.message.received {
+  background: #0f172a;
+  align-self: flex-start;
+  border-top-left-radius: 0.25rem;
+}
+
+.message.sent {
+  background: #10b981;
+  color: #022c22;
+  align-self: flex-end;
+  border-top-right-radius: 0.25rem;
+}
+
+.time {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.7rem;
+  opacity: 0.6;
+}
+
+.send-btn {
+  padding: 0.65rem 1.25rem;
+  background: #10b981;
+  color: #022c22;
+  border-radius: 9999px;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.send-btn:hover {
+  opacity: 0.9;
+}
